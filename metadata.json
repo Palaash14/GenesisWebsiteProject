@@ -1,0 +1,5 @@
+{
+  "name": "SightLine",
+  "description": "SightLine: Real-time visual intelligence. Empowering accessibility through intelligent computer vision and tactical alerts.",
+  "requestFramePermissions": ["camera"]
+}
